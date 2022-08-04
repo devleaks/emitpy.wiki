@@ -1,6 +1,3 @@
-Welcome to the emitpy wiki.
-
-
 Emitpy is a sofware to generate synthetic ADS-B messages as they would be produced by ADS-B emitter.
 The primary goal is to produce sets of reproducible, deterministic, realistic ADS-B data for software that process or use them.
 
