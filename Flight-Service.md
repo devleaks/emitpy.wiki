@@ -14,3 +14,14 @@ For sake of simplicity, we restrict the selection of appropriate Flight Service 
 1. The Aircraft Type class (A to F, based on its size)
 
 It is common practice to also base Service and Service scheduling on airlines or destinations.
+
+## Turnaround
+
+A Turnaround is a container element for Flight Services of two linked flights, an arrival followed by a departure.
+
+A Turnaround contains:
+
+1. A reference for Flight Service of an arrival flight
+1. A reference for Flight Service of a departure flight
+1. An optional reference to a Tow Service (no fully implemented yet)
+
