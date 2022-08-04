@@ -19,3 +19,17 @@ A service is a container elements that contains:
 A Service can be simple or multiple. In the later case, a single vehicle will run back and forth between the aircraft and a depot
 until the quantity of service is reached. This can, for exemple, be used to control a baggage train
 that carries a limited number of baggage during each trip to the baggage center.
+
+A Service represents the movement of a vehicle:
+* from a starting position (stored in the vehicle)
+* to a Ramp to perform a service (with optionnal run to/from a depot)
+* to a optional final position (saved in the vehicle)
+(If there is no optional final position, the closest parking is selected.)
+
+## Mission
+
+A Mission is special Service that represents the movement of a Mission Vehicle:
+* from a starting position (stored in the vehicle)
+* to each check point in the list of check points to cover
+* to a optional final position (saved in the vehicle)
+
