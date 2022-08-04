@@ -1,6 +1,6 @@
 # Core Entities
 
-1. The Managed Airport
+1. The [Managed Airport](https://github.com/devleaks/emitpy/wiki/Managed-Airport)
 
 # Flight-Related Entities
 
