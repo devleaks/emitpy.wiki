@@ -34,7 +34,8 @@ All data is provided in structured files described in the following pages.
 1. Aircraft
 1. Flight
 
-## Ground Support Entities
+
+## Ground Support Related Entities
 
 1. Service
 1. Service Vehicle
@@ -43,10 +44,12 @@ All data is provided in structured files described in the following pages.
 1. Missions
 1. Aircraft Service Point Profile
 
+
 ## Aicraft/Vehicle Movement Related Entities
 
 1. Movement
 1. Emission
+
 
 ## Movement Communication
 
@@ -54,10 +57,40 @@ All data is provided in structured files described in the following pages.
 
 
 
-# Necessary Data
+# Data
 
 ## Aeronautical Data
+
+1. Airways
+1. Terminals (airports)
+1. Terminal Procedures
+1. (Airspaces)
+
+
+## Managed Airport Data
+
+1. Taxiways
+1. Ramps
+1. Taxi-out Holding Positions (taxi out queue)
+1. Runway Exits
+
+1. Service roads
+1. Service hangar (catering, fuel, baggage belt hangar...)
+1. GSE parkings (temporary or permanent)
+
+
+## Airport Operation Data
+
+1. Aircraft service tasks (on arrival, on departure), list and schedule
+1. Arrival and Departure Time Tables or Flight Boards
+1. (Starting Situation)
 
 ## Business Entities
 
 1. Company
+1. GSE fleet
+
+
+## Environemental Data
+
+1. METAR
