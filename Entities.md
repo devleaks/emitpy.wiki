@@ -9,10 +9,10 @@
     1. Airways
     1. Navaids, fixes
     1. Airport (terminals)
+    1. Terminal Procedures
     1. Runways
     1. Taxiways
     1. Ramps
-    1. Terminal Procedures
     1. Aeroway Points of Interest (POI): Runway exit, taxi hold positions.
 1. [Aircraft](https://github.com/devleaks/emitpy/wiki/Aircraft)
 1. [Flight](https://github.com/devleaks/emitpy/wiki/Flight)
@@ -31,7 +31,7 @@
 
 # Aicraft/Vehicle Movement Related Entities
 
-1. Movement
+1. [Movement](https://github.com/devleaks/emitpy/wiki/Movement)
 1. Emission
 
 
