@@ -23,3 +23,7 @@ What can be done with flights can be done with all simulated movements. When the
 that was schduled to arrive at 17:20 at the ramp, arrives earlier, emitpy reschedule the movement accordingly.
 
 Emitpy generates ADS-B tracks like they would be produced by aircraft and ground vehicles.
+
+Often, tracks of movements are collected from alternate sources such as airport ground radars or other geolocalisation
+services. Emitpy can also simulate those other "vehicle position reporting" equipments.
+
