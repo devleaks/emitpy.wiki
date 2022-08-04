@@ -1,4 +1,5 @@
-The Managed Airport is a container for all data necessary for airport movement.
+The Managed Airport is a container for all data necessary for airport movement,
+both aircraft movements (taxi) and ground support vehicle movements.
 
 The Managed Airport contains:
 
