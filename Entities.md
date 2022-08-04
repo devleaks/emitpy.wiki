@@ -1,1 +1,34 @@
-# todo
+# Flight-Related Entities
+
+1. Airspace
+1. Airspaces
+1. Terminal Procedures
+1. Airport
+1. Runways
+1. Taxiways
+1. Ramps
+1. Aeroway Points of Interest (POI): Runway exit, taxi hold positions.
+1. Aircraft
+1. Flight
+
+
+# Ground Support Related Entities
+
+1. Service
+1. Service Vehicle
+1. Flight Service
+1. Turnaround
+1. Missions
+1. Aircraft Service Point Profile
+
+
+# Aicraft/Vehicle Movement Related Entities
+
+1. Movement
+1. Emission
+
+
+# Movement Communication
+
+1. Output: Queue and Formatting
+
