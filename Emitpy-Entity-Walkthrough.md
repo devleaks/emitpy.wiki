@@ -18,3 +18,46 @@ Finally, to further enhance realism, we take environmental data into account:
 2. Airport "business" at time of simulation
 
 All data is provided in structured files described in the following pages.
+
+# Emitpy Entities
+
+## Flight-Related Entities
+
+1. Airspace
+1. Airspaces
+1. Terminal Procedures
+1. Airport
+1. Runways
+1. Taxiways
+1. Ramps
+1. Aeroway Points of Interest (POI): Runway exit, taxi hold positions.
+1. Aircraft
+1. Flight
+
+## Ground Support Entities
+
+1. Service
+1. Service Vehicle
+1. Flight Service
+1. Turnaround
+1. Missions
+1. Aircraft Service Point Profile
+
+## Aicraft/Vehicle Movement Related Entities
+
+1. Movement
+1. Emission
+
+## Movement Communication
+
+1. Output: Queue and Formatting
+
+
+
+# Necessary Data
+
+## Aeronautical Data
+
+## Business Entities
+
+1. Company
