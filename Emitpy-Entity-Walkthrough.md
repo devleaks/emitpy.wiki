@@ -94,3 +94,28 @@ All data is provided in structured files described in the following pages.
 ## Environemental Data
 
 1. METAR
+
+
+# Data Sources
+
+## Aeronautical Data
+
+ARINC
+X-Plane
+
+## Airport Configuration Data
+
+OpenStreetMap (Taxiways, ramps, gates, service roads)
+
+
+## Manual Input
+
+1. Airport points and areas of interest (hangars, service points...)
+1. Taxiway entries (runway exits), taxi holding positions
+1. Company directory
+1. Airline frequencies
+1. Route frequencies
+1. Flightboard (arrivals, departures)
+
+
+
