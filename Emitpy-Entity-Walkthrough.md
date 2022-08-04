@@ -100,12 +100,16 @@ All data is provided in structured files described in the following pages.
 
 ## Aeronautical Data
 
-ARINC
-X-Plane
+* X-Plane
+* FAA (CIFP, current AIRAC cycle)
+* (ARINC of current AIRAC cycle)
+
 
 ## Airport Configuration Data
 
-OpenStreetMap (Taxiways, ramps, gates, service roads)
+* OpenStreetMap (Taxiways, ramps, gates, service roads)
+* X-Plane
+* (AIX-M)
 
 
 ## Manual Input
