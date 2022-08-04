@@ -23,7 +23,8 @@
 1. Flight Service
 1. Turnaround
 1. Missions
-1. Aircraft Service Point Profile
+1. Ramp Service Point Profile
+1. Service roads
 
 
 # Aicraft/Vehicle Movement Related Entities
