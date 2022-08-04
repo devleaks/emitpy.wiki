@@ -22,3 +22,4 @@ Managed Airport configuration is built from
 * OpenStreetMap extracts and processing
 * Manually created files that place necessary missing information
 
+The Managed Airport also contains some dynamic reference information such as local weather.
