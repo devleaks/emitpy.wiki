@@ -5,7 +5,7 @@
 # Flight-Related Entities
 
 1. [Airspace](https://github.com/devleaks/emitpy/wiki/Airspace)
-1. Airspaces
+1.1. Airspaces
 1. Terminal Procedures
 1. Airport
 1. Runways
