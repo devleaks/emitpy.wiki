@@ -20,11 +20,11 @@
 
 # Ground Support Related Entities
 
-1. Service
+1. [Service](https://github.com/devleaks/emitpy/wiki/Service)
 1. Service Vehicle
-1. Flight Service
+1. [Flight Service](https://github.com/devleaks/emitpy/wiki/Flight-Service)
 1. Turnaround
-1. Missions
+1. [Missions](https://github.com/devleaks/emitpy/wiki/Service-missions)
 1. Ramp Service Point Profile
 1. Service roads
 
@@ -32,10 +32,10 @@
 # Aicraft/Vehicle Movement Related Entities
 
 1. [Movement](https://github.com/devleaks/emitpy/wiki/Movement)
-1. Emission
+1. [Emission](https://github.com/devleaks/emitpy/wiki/Emission)
 
 
 # Movement Communication
 
-1. Output: Queue and Formatting
+1. [Output](https://github.com/devleaks/emitpy/wiki/Output): Queue and Formatting
 
