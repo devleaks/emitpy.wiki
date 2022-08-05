@@ -1,3 +1,8 @@
+## Pre-Requisite
+
+Emitpy needs a working instance of a Redis-Stack.
+The instance must be configured to use Redis-JSON (Redis Geospatial is now natively available in Redis).
+
 ### Python environment
 
 First prepare a python environment for the application.
@@ -18,6 +23,9 @@ The adobe directory must be read-write.
 
 Adjust the file src/emitpy/parameters.py to adjust _DIR variables to point at the above directory
 and your X-Plane software directory.
+
+You also need to adjust the Redis database access parameters.
+(Emitpy uses the official redis python package.)
 
 ## Initial Data Load
 
