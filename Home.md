@@ -10,6 +10,8 @@ ADS-B messages that would be produced during that flight are published on a Redi
 
 Emitpy can also generate ADS-B messages produced by ground support vehicle traveling on service roads in the vicinity of the airport.
 
+The [entity section](https://github.com/devleaks/emitpy/wiki/Emitpy-Entity-Walkthrough) describes all objects defined and used by Emitpy.
+
 Emitpy has been designed as a closed box. A REST API allows users to place requests for flights and ground vehicle movements.
 ADS-B messages are then automagically immediately produced on a (Redis) output queue.
 
