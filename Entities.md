@@ -24,7 +24,7 @@
 1. Service Vehicle
 1. [Flight Service](https://github.com/devleaks/emitpy/wiki/Flight-Service)
 1. Turnaround
-1. [Missions](https://github.com/devleaks/emitpy/wiki/Service-missions)
+1. [Missions](https://github.com/devleaks/emitpy/wiki/Service#missions)
 1. Ramp Service Point Profile
 1. Service roads
 
