@@ -6,7 +6,7 @@ For example, it is possible to request the track for a flight from any airport t
 A realistic flight path is be created, including standard departure, route on airways/jetways, standard arrival and taxi.
 Aircraft performances are taken into account to generate realistic paths.
 
-Then ADS-B messages that would be produced during that flight will be generated on a Redis publish/subscribe queue.
+ADS-B messages that would be produced during that flight are published on a Redis queue.
 
 Emitpy can also generate ADS-B messages produced by ground support vehicle traveling on service roads in the vicinity of the airport.
 
@@ -14,10 +14,10 @@ Emitpy has been designed as a closed box. A REST API allows users to place reque
 ADS-B messages are then automagically immediately produced on a (Redis) output queue.
 
 Emitpy has numerous options to generate tracks, and control the timing of emission.
-They are all described in here in the Usage section.
+They are all described in here in the [Usage](https://github.com/devleaks/emitpy/wiki/Usage) section.
 
-Emitpy uses data from different sources but no data is stored in the repository.
-You have to either get those data yourself, and present them as described in some sections here.
+Emitpy uses data from different sources but no data is stored in this github repository.
+You have to either get those data yourself, and present them as described in [Data and Data Sources](https://github.com/devleaks/emitpy/wiki/Data-and-Data-Sources).
 The reason is that data is sometimes proprietary and not distribuable.
 
 ## Emitpy Usage
