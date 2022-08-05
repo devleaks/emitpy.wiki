@@ -26,7 +26,7 @@ A queue is a time ordered list of message.
 The time is represented by Unix timestamp float numbers.
 
 A Queue has two important data associated with it:
-* The Queue time
+* The Queue start time
 * The Queue speed
 
 The Queue time is the time at which the queue will publish its items in the list.
@@ -44,9 +44,19 @@ and 60 (sixty times faster, 1 minute last 1 second.)
 A broadcaster reads queue elements and publishes them into a Redis Publish/Subscribe queue
 respecting the Queue time and speed.
 
+When a Queue's Broadcaster starts or restarts, the Queue starts at the start time of the Queue
+and time runs at the speed of the queue.
+
 This process terminates Emitpy main task.
 
+
+### Hypercaster
+
 Emitpy can have more than one output queue.
+
+Emitpy has a internal, private queue called wire where it
+publishes structured messages of general interest.
+
 The Hypercaster is the managing process that overlook all queues.
 The Hypercaster creates, starts, stops, restarts, adjusts time and speed, and deletes queues.
 It also gracefully stops queues on application termination.
