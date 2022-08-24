@@ -6,5 +6,6 @@ A Movement is a container class that contains:
 * A reference to either the Flight that the aircraft serves, or the Service that the ground vehicle completes.
 
 A Movement is a collection of ordered, timed positions in space (lat,lon,alt) or on the ground of the airport (lat,lon only).
-Some of the positions of the Movement and uniquely named and used to point at a precise moment of the movement.
-(examples: take-off, touch-down, top-of-descend, or arrived-at-ramp, servicing.)
+
+Some of the positions of the Movement and uniquely named and used to designate a precise moment of the movement.
+They are called movement Marks. (Examples: take-off, touch-down, top-of-descend, or arrived-at-ramp, servicing.)
