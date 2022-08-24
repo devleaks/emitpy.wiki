@@ -10,7 +10,7 @@ A service is a container elements that contains:
 
 * The name of the service being performed
 * The desired scheduled time of the service
-* A quatity of service asked, which will be used to determined the duration of the service
+* A quantity of service asked, which will be used to determined the duration of the service
 * A reference to the vehicle that performs the service
 * A reference to the location where the service occurs
 * A reference to the position where the vehicle will go after its service.
