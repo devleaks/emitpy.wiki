@@ -18,7 +18,7 @@
 1. [Flight](https://github.com/devleaks/emitpy/wiki/Flight)
 
 
-# Ground Support Related Entities
+# Ground Support-Related Entities
 
 1. [Service](https://github.com/devleaks/emitpy/wiki/Service)
 1. Service Vehicle
@@ -29,7 +29,7 @@
 1. Service roads
 
 
-# Aicraft/Vehicle Movement Related Entities
+# Aicraft/Vehicle Movement-Related Entities
 
 1. [Movement](https://github.com/devleaks/emitpy/wiki/Movement)
 1. [Emission](https://github.com/devleaks/emitpy/wiki/Emission)
