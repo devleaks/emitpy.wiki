@@ -1,4 +1,4 @@
-Emitpy is a sofware that generates synthetic ADS-B messages as they would be produced by ADS-B emitter.
+Emitpy is a sofware that generates synthetic ADS-B messages as they would be produced by ADS-B emitter(s).
 The primary goal is to produce sets of reproducible, deterministic, realistic ADS-B data for software that process or use them.
 
 For example, it is possible to request the track for a flight from any airport to any airport.
