@@ -12,6 +12,8 @@ To realistically monitor the airport, we need two types of information for that 
 
 All these entities will be desicribed in the [Managed Airport](https://github.com/devleaks/emitpy/wiki/Managed-Airport) page.
 
+## Airport Activity, Movements
+
 The activity emitpy will produce consists of
 1. Aicraft movements (flights, taxi in and out)
 1. Service vehicle movements (handling turnaround tasks)
@@ -21,9 +23,9 @@ To generate realistic movements, emitpy needs additional information.
 ## The Aerospace
 
 To create flight path arriving or departing from the managed airport, we need the following data:
-1. Airspace data including air routes, navigational aids, fixes,
+1. [Airspace](https://github.com/devleaks/emitpy/wiki/Airspace) data including air routes, navigational aids, fixes,
    airport terminal procedures for departures and arrivals, airspace restrictions
-1. Aircraft data such as performance data (speeds, sizes, weights...)
+1. [Aircraft](https://github.com/devleaks/emitpy/wiki/Aircraft) data such as performance data (speeds, sizes, weights...)
 
 ## Operations
 
