@@ -10,7 +10,7 @@ Aircraft performances are taken into account to generate realistic 3D paths for 
 Emitpy also generate ADS-B messages produced by ground support vehicles servicing aircraft on the ground
 or traveling on service roads in the vicinity of the airport.
 
-The [entity section](https://github.com/devleaks/emitpy/wiki/Emitpy-Entity-Walkthrough) describes entities defined and used by Emitpy.
+The [Entity section](https://github.com/devleaks/emitpy/wiki/Emitpy-Entity-Walkthrough) describes entities defined and used by Emitpy.
 
 Emitpy has been designed as a closed box. A REST API allows users to place requests for flights and ground vehicle movements.
 ADS-B messages are then automagically immediately produced on a (Redis) output queue.
