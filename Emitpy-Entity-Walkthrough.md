@@ -1,28 +1,40 @@
+Emitpy has primarly be designed to generate ADS-B activity on the ground of an airport.
+The ADS-B activity is created by both aircrafts and ground support vehicles.
+
 ## The Managed Airport
 
 The central Emitpy entity is the « [Managed Airport](https://github.com/devleaks/emitpy/wiki/Managed-Airport) ».
+It is the airport for which emitpy will generate the activity.
 
-The Managed Airport is the airport we monitor.
 To realistically monitor the airport, we need two types of information for that airport:
 1. Airport configuration description: Runways, taxiways, ramps, service roads, parking and storage areas and hangar,
 2. Business information: Operating handlers, operating airlines, airline routes, schedules, and so on.
 
+All these entities will be desicribed in the [Managed Airport](https://github.com/devleaks/emitpy/wiki/Managed-Airport) page.
+
+The activity emitpy will produce consists of
+1. Aicraft movements (flights, taxi in and out)
+1. Service vehicle movements (handling turnaround tasks)
+
+To generate realistic movements, emitpy needs additional information.
+
 ## The Aerospace
 
-To create realistic flight path arriving or departing from the managed airport, we need the following data:
-1. Airspace data including air routes, navigational aids, fixes, airport terminal procedures for departures and arrivals, airspace restrictions
-2. Aircraft data such as performance data (speeds, sizes, weights...)
+To create flight path arriving or departing from the managed airport, we need the following data:
+1. Airspace data including air routes, navigational aids, fixes,
+   airport terminal procedures for departures and arrivals, airspace restrictions
+1. Aircraft data such as performance data (speeds, sizes, weights...)
 
 ## Operations
 
-To create airport operations we yet need additional data such as
+To create airport operations emitpy needs additional data such as
 1. Aircraft turnaround routines
-2. Airport capacity and equipment
+1. Airport capacity and equipment (ramp/parking, service vehicle fleet...)
 
 ## Environment
 
-Finally, to further enhance realism, we take environmental data into account:
+Finally, to further enhance realism, emitpy takes environmental data into account:
 1. METAR and local meteorological data
-2. Airport "business" at time of simulation
+1. Airport "business" (activity) at time of simulation (realistic time tables...)
 
 All data is provided in structured files described in the [following pages](https://github.com/devleaks/emitpy/wiki/Entities).
