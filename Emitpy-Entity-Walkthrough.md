@@ -30,7 +30,7 @@ To create flight path arriving or departing from the managed airport, we need th
 ## Operations
 
 To create airport operations emitpy needs additional data such as
-1. Aircraft turnaround routines
+1. Aircraft [turnaround](https://github.com/devleaks/emitpy/wiki/Turnaround) routines
 1. Airport capacity and equipment (ramp/parking, service vehicle fleet...)
 
 ## Environment
