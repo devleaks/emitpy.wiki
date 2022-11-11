@@ -1,4 +1,4 @@
-An Emission represent the broadcast of the position of an aircraft or a ground vehicle during its Movement.
+An Emission represent the broadcast of the positions of an aircraft or a ground vehicle during its Movement.
 
 A Emission is a collection of ordered, timed positions where the aircraft or the g.s.e. will broadcast (emit) its position.
 
