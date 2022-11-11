@@ -18,7 +18,7 @@ For ground support vehicle movements:
 1. Depots, or "processing centers" for all ground services (baggage, fuel, catering...)
 1. Optionnally, check points for surveillance vehicles
 
-Managed Airport configuration is built from
+[Managed Airport configuration](https://github.com/devleaks/emitpy/wiki/Data-and-Data-Sources) is built from
 
 * OpenStreetMap extracts and processing
 * Manually created files that locates necessary missing information
@@ -28,5 +28,5 @@ The Managed Airport also contains some dynamic reference information such as loc
 ## EmitApp
 
 The EmitApp object is a Managed Airport with all functions necessary to create flights or services
-added to it. It is mainly used by the API application, but it can be used directly from python.
-
+added to it. It is mainly used by the API application.
+It can also be used directly from python as a Python API.
