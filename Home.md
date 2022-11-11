@@ -1,10 +1,11 @@
 Emitpy generates synthetic ADS-B messages as they would be produced by ADS-B emitter(s) like,
 in the context of airports, aircrafts or airport ground vehicles.
 
-The primary goal is to produce sets of reproducible, deterministic, realistic ADS-B data for software that process or use them.
+The primary goal is to produce sets of reproducible, deterministic, realistic ADS-B data (_«messages»_) for software that process or use them.
 
-For example, emit generates all ADS-B messages that an aircraft would produce when flying between two airports.
-A realistic 3-D flight path is be created, including standard departure, route on airways/jetways, standard terminal arrival and taxi.
+For example, emitpy generates all ADS-B messages that an aircraft would produce when flying between two airports.
+A realistic 3-D flight path is be created, including standard departure procedure,
+en-route on airways/jetways, standard terminal arrival procedure and taxi from the runway to the gate.
 Aircraft performances are taken into account to generate realistic 3D paths for both lateral and vertical navigation.
 
 Emitpy also generate ADS-B messages produced by ground support vehicles servicing aircraft on the ground
