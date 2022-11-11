@@ -1,5 +1,6 @@
 Emitpy has primarly be designed to generate ADS-B activity on the ground of an airport.
-The ADS-B activity is created by both aircrafts and ground support vehicles.
+The ADS-B activity is created by both aircrafts arriving and departing
+and ground support vehicles circulating on airport service roads.
 
 ## The Managed Airport
 
