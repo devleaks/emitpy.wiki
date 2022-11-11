@@ -11,7 +11,7 @@ To realistically monitor the airport, we need two types of information for that 
 1. Airport configuration description: Runways, taxiways, ramps, service roads, parking and storage areas and hangar,
 2. Business information: Operating handlers, operating airlines, airline routes, schedules, and so on.
 
-All these entities will be desicribed in the [Managed Airport](https://github.com/devleaks/emitpy/wiki/Managed-Airport) page.
+All these entities will be described in the [Managed Airport](https://github.com/devleaks/emitpy/wiki/Managed-Airport) page.
 
 ## Airport Activity, Movements
 
