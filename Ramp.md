@@ -1,6 +1,9 @@
 A Ramp is a parking for an aircraft where it can be serviced.
 
-In its simplest representation, a Ramp is an oriented point.
+In its simplest representation, a Ramp is a (mandatory) _oriented_ point.
+
+Ramps are available on both taxiway network and service road network.
+That's where aircrafts and service vehicles "meet".
 
 ## Ramp Service Point Profile
 
