@@ -31,3 +31,9 @@ from the runway to the ramp (or the opposite.)
 A departing flight runs from the off-block at the ramp at the managed airport to the end of roll at the destination airport.
 
 An arriving flight runs from the start of roll at the origin airport to the final on-block at the ramp at the managed airport.
+
+
+## Restrictions
+
+(*) Currently, flight restrictions (both altitude and speed restrictions) are not taken into account,
+except for the speed limit of 250kn under FL100.
