@@ -52,12 +52,13 @@ all required queues.
 
 ## Redis-commander
 
-You can install redis-commander and use it to explore the redid-stack databases.
+You can install redis-commander and use it to explore the redis-stack databases.
 Emitpy uses database 0 to 3.
 
 ## Emitpy Viewer
 
-In directory src/web/emitview, there is a node-red installation for vizualize emitpy output.
+In directory src/web/emitview, there is a node.js based node-red application to vizualize emitpy output.
+Note.js need to be installed on your computer.
 
 ```
 % yarn install
