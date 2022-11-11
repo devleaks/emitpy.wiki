@@ -16,8 +16,8 @@ All these entities will be described in the [Managed Airport](https://github.com
 ## Airport Activity, Movements
 
 The activity emitpy will produce consists of
-1. Aicraft movements (flights, taxi in and out)
-1. Service vehicle movements (handling turnaround tasks)
+1. [Aicraft movements](https://github.com/devleaks/emitpy/wiki/Flight) (flights, taxi in and out)
+1. [Service vehicle movements](https://github.com/devleaks/emitpy/wiki/Service) (handling turnaround tasks)
 
 To generate realistic movements, emitpy needs additional information.
 
