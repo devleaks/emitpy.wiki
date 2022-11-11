@@ -15,6 +15,30 @@ The Aircraft Performance entity is an aircraft type for which performance data i
 An Aircraft Performance entity has a base Aircraft Type but can also be used for
 a list of equivalent Aircraft Types.
 
+## Aircraft Class
+
+Aircraft Performances are assigned an Aircraft Class.
+
+An Aircraft Class is a kind of Aicraft Performance Superclass that can be used by numerous aircrafts.
+
+Aircraft Class is losely assigned by aircraft wingspan:
+
+```
+# ws = wing span in meters
+    try_class = "A"
+    if ws > 78:
+        try_class = "F"
+    elif ws > 65:
+        try_class = "E"
+    elif ws > 50:
+        try_class = "D"
+    elif ws > 40:
+        try_class = "C"
+    elif ws > 32:
+        try_class = "B"
+```
+
+
 # Aircraft
 
 A emitpy Flight can only be completed by an aircraft for which we do have all necessary
