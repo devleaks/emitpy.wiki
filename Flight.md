@@ -38,4 +38,5 @@ An arriving flight runs from the start of roll at the origin airport to the fina
 ## Restrictions
 
 (*) Currently, flight restrictions (both altitude and speed restrictions) are not taken into account,
-except for the speed limit of 250kn under FL100.
+whether coming from flight procedures or airspace restrictions,
+except for the speed limit of 250kn under FL100 (which is not a worldwide practice).
