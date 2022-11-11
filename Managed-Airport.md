@@ -20,8 +20,9 @@ For ground support vehicle movements:
 
 [Managed Airport configuration](https://github.com/devleaks/emitpy/wiki/Data-and-Data-Sources) is built from
 
-* OpenStreetMap extracts and processing
-* Manually created files that locates necessary missing information
+* Existing data available either in _Open Source_ repositories, or flight simulation games,
+* OpenStreetMap extracts and processing,
+* Manually created files that locates necessary missing information.
 
 The Managed Airport also contains some dynamic reference information such as local weather.
 
