@@ -39,4 +39,5 @@ Finally, to further enhance realism, emitpy takes environmental data into accoun
 1. METAR and local meteorological data
 1. Airport "business" (activity) at time of simulation (realistic time tables...)
 
-All data is provided in structured files described in the [following pages](https://github.com/devleaks/emitpy/wiki/Entities).
+All data is provided in structured files described in the
+[Data and Data Sources](https://github.com/devleaks/emitpy/wiki/Data-and-Data-Sources) page.
