@@ -9,3 +9,21 @@ Python scripts that use Emitpy from either the Python EmitApp,
 or submit requests via the REST API are available.
 
 Please recall that the web application always need to be started to allow for the queues to work.
+
+# REST API
+
+## Flights
+
+## Services
+
+### Missions
+
+## Rescheduling
+
+# Formatting and Output Queue
+
+## Output Formating
+
+## Queue
+
+### Queue Time and Speed
