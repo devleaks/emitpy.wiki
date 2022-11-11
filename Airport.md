@@ -24,7 +24,7 @@ The AirportBase entity is an abstract (class) container for a Managed Airport.
 
 Its implementations build ManagedAirport from different data sources.
 
-# Manager Airport
+# Managed Airport
 
 A Managed Airport is an AirportBase for which we asssemble necessary data from sources.
 
