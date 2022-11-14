@@ -24,7 +24,7 @@ Second, if flight procedures are available at an airport,
 
 Third, vertical navigation is added taking into account aircraft performances.
 
-Fourth, flights are smoothed, both laterally and vertically with a potential to include optimal fliht path.
+Fourth, flights are smoothed, both laterally and vertically with a potential to include optimal flight path.
 
 Finally, taxi in or out is added at the managed airport,
 using the taxiway network,
