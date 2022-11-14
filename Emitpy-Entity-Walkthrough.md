@@ -7,9 +7,9 @@ and ground support vehicles circulating on airport service roads.
 The central Emitpy entity is the « [Managed Airport](https://github.com/devleaks/emitpy/wiki/Managed-Airport) ».
 It is the airport for which emitpy will generate the activity.
 
-To realistically monitor the airport, we need two types of information for that airport:
+To realistically monitor the airport, we need two types of information:
 1. Airport configuration description: Runways, taxiways, ramps, service roads, parking and storage areas and hangar,
-2. Business information: Operating handlers, operating airlines, airline routes, schedules, and so on.
+2. Business information: Operating handlers, operating airlines, airline routes, schedules, turnaround operations, and so on.
 
 All these entities will be described in the [Managed Airport](https://github.com/devleaks/emitpy/wiki/Managed-Airport) page.
 
